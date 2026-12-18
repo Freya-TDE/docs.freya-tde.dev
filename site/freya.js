@@ -1,3 +1,13 @@
+// GitHub-Knopf in der Kopfleiste öffnet einen neuen Tab.
+// Open the repository button in the header in a new tab.
+(function () {
+  var git = document.querySelector('.right-buttons a[href^="https://github.com/"]');
+  if (git) {
+    git.target = "_blank";
+    git.rel = "noopener";
+  }
+})();
+
 // Sprachumschalter und deutsche Beschriftung der Darstellungswahl.
 // Language switch (same page in the other language) and German theme labels.
 (function () {

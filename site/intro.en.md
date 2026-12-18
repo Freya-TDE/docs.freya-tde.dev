@@ -10,7 +10,7 @@ program's repository and rebuilt with every change.
 </div>
 
 The project's homepage with installation and news: [freya-tde.dev](https://freya-tde.dev).
-Issues and wishes: on [GitHub](https://github.com/Freya-TDE) or to
+Issues and wishes: on [GitHub](https://github.com/Freya-TDE/Freya-TDE) or to
 [support@freya-tde.dev](mailto:support@freya-tde.dev).
 
 All projects are free software (MIT or Apache-2.0) by Dragon Software.

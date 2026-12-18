@@ -10,7 +10,7 @@ aus dem Repository des Programms stammen und mit jeder Änderung neu erzeugt wer
 </div>
 
 Die Startseite des Projekts mit Installation und Neuigkeiten: [freya-tde.dev](https://freya-tde.dev).
-Fehler und Wünsche: auf [GitHub](https://github.com/Freya-TDE) oder an
+Fehler und Wünsche: auf [GitHub](https://github.com/Freya-TDE/Freya-TDE) oder an
 [support@freya-tde.dev](mailto:support@freya-tde.dev).
 
 Alle Projekte sind freie Software (MIT oder Apache-2.0) von Dragon Software.
